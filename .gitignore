@@ -132,7 +132,6 @@ _deps/
 # --- Logs, Test & Coverage Artifacts ---
 *.log
 *.sum
-*.xml
 Testing/
 coverage/
 *.gcov
@@ -163,3 +162,21 @@ third_party/pdfium/mac/**/*.a
 third_party/pdfium/**/.pdfium-installed
 third_party/.pdfium_download_tmp/
 
+# XML fixtures and source data remain versionable; ignore reports by location.
+# --- Local verification workspaces and generated reports ---
+.codex_build/
+.codex_perf_*/
+.codex_tmp/
+*_artefacts/
+CMakeUserPresets.json
+.ninja_deps
+.ninja_log
+build.ninja
+rules.ninja
+DartConfiguration.tcl
+/test-results*.xml
+/junit*.xml
+
+# --- Local Python environments ---
+.venv/
+venv/
