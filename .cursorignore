@@ -1,0 +1,33 @@
+# ============================================================================
+# Repo Forge v2 — Canonical AI Context Shield (.ignore / .cursorignore / .repomixignore)
+# Keeps required compiler/vendor files on disk while blocking LLM token burn.
+# ============================================================================
+
+# --- OS, IDE & LSP Caches ---
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+.clangd/
+.ccls-cache/
+.cache/
+compile_commands.json
+*.log
+*.bak
+*.old
+*.orig
+
+# --- C++ / JUCE Auto-Generated, Build & Vendor Vampires ---
+JuceLibraryCode/
+Builds/
+build/
+build-*/
+cmake-build-*/
+*_artefacts/
+.codex_build/
+.codex_perf_*/
+.codex_tmp/
+**/BinaryData.cpp
+**/BinaryData.h
+**/BinaryData*.cpp
+third_party/
