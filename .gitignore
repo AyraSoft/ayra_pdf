@@ -180,3 +180,6 @@ DartConfiguration.tcl
 # --- Local Python environments ---
 .venv/
 venv/
+
+# --- Local AI Agent Settings ---
+.claude/settings.local.json
